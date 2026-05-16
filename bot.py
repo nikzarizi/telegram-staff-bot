@@ -8,14 +8,15 @@ from telegram.ext import (
     ContextTypes
 )
 
+import os
+
 import requests
 
 from telegram import InputFile
 
-TOKEN = "7399418060:AAEHkkfeD16AaMrqK220RxeM8bm6enETdaY"
+TOKEN = os.environ.get("7399418060:AAEHkkfeD16AaMrqK220RxeM8bm6enETdaY")
 
-SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyX7QI5bwjyrMf97RJx1d0hkmIovWF1JZpL15UFuA5fnCDHXHpS-4Q6olCbbciIEbVe/exec"
-
+SCRIPT_URL = os.environ.get("https://script.google.com/macros/s/AKfycbyX7QI5bwjyrMf97RJx1d0hkmIovWF1JZpL15UFuA5fnCDHXHpS-4Q6olCbbciIEbVe/exec")
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
