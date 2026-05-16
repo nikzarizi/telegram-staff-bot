@@ -8,13 +8,15 @@ from telegram.ext import (
     ContextTypes
 )
 
-import os
-
 import requests
 
 from telegram import InputFile
 
+import os
+
 TOKEN = os.environ.get("7399418060:AAEHkkfeD16AaMrqK220RxeM8bm6enETdaY")
+
+print("TOKEN:", TOKEN)
 
 SCRIPT_URL = os.environ.get("https://script.google.com/macros/s/AKfycbyX7QI5bwjyrMf97RJx1d0hkmIovWF1JZpL15UFuA5fnCDHXHpS-4Q6olCbbciIEbVe/exec")
 
