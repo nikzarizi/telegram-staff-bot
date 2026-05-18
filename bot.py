@@ -14,11 +14,11 @@ from telegram import InputFile
 
 import os
 
-TOKEN = os.environ.get("7399418060:AAEHkkfeD16AaMrqK220RxeM8bm6enETdaY")
+TOKEN = os.environ.get("BOT_TOKEN")
 
 print("TOKEN:", TOKEN)
 
-SCRIPT_URL = os.environ.get("https://script.google.com/macros/s/AKfycbyX7QI5bwjyrMf97RJx1d0hkmIovWF1JZpL15UFuA5fnCDHXHpS-4Q6olCbbciIEbVe/exec")
+SCRIPT_URL = os.environ.get("SCRIPT_URL")
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
